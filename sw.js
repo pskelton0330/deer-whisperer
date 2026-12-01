@@ -1,6 +1,6 @@
 
-const CACHE = 'deer-whisperer-77000a54e06b';
-const FILES = ["assets/index-ILFmK77r.js","assets/index-qAU2vPwu.css","favicon.ico","icon-192.png","icon-512.png","index.html","manifest.webmanifest","placeholder.svg","robots.txt"];
+const CACHE = 'deer-whisperer-071d8de36bca';
+const FILES = ["assets/index-ILFmK77r.js","assets/index-qAU2vPwu.css","favicon.ico","icon-192.png","icon-512.png","index.html","manifest.webmanifest","placeholder.svg","robots.txt","THIRD_PARTY_NOTICES.txt"];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(file => new URL(file, self.registration.scope).href))));
 });
